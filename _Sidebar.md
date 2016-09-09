@@ -1,3 +1,5 @@
+# Installation Guide
+
  - [Upgrade UEFI BIOS]
  - Create OS X Installer
   - [OS X] [osx]
