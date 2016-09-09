@@ -7,14 +7,18 @@
 >  3. [Patch] (#patch)
 
 # [Extract] (#extract)
- - [Clover Bootloader] (#clover) (Recommended)
+ - **[Clover Bootloader] (#clover) (Recommended)**
 
-   At Clover Bootloader Screen, press F4 to extract.  
-   ACPI file will be save to `EFI/CLOVER/ACPI/Orign`. 
+    At Clover Bootloader Screen,  
+    Press F4 to extract. In some case will be Fn+F4. (There will be no feedback)  
+    > ACPI file will be save to **`EFI/CLOVER/ACPI/Orign`** folder. 
 
- - [AIDA64] (#aida64)
+ - **[AIDA64 Engineer] (#aida64) (Exteact In Windows)**
 
-    Download [AIDA64].
+    1. Download [AIDA64].
+    2. Use ACPI TOOL
+        ![] (http://i.imgur.com/B8zYLPK.jpg)  
+        ![] (http://i.imgur.com/VmSWcCE.jpg)  
 
 # [Disassemble] (#disassemble)
 
@@ -28,7 +32,7 @@
     ```
 
  2. **Disassemble with refs.txt**  
-    1. Move all DSDT SSDT files to a folder  
+    1. Move all Named **`DSDT.*`** **`SSDT*.*`** files to a folder, Change it's name into **`DSDT.aml`**  **`SSDT*.aml`**. 
     2. Copy
         ```
         External(MDBG, MethodObj, 1)
