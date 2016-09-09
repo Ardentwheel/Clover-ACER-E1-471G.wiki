@@ -1,8 +1,8 @@
 
 > ### **Contents**
 >  - [Extract] (#extract)
->        - [Clover Bootloader] (#clover) (Recommended)
->        - [AIDA64] (#aida64)
+>        - [Clover Bootloader] (#clover-bootloader-recommended) (Recommended)
+>        - [AIDA64] (#aida64-engineer-exteact-in-windows)
 >  - [Disassemble] (#disassemble)
 >        1. [Install Iasl] (#iasl)
 >        2. [Disassemble with refs.txt] (#disassemble_with_refs)
@@ -13,13 +13,13 @@
 >        4. [Patch You Own Need] (#own_need)
 
 # [Extract] (#extract)
- - **[Clover Bootloader] (#clover) (Recommended)**
+ - #### **Clover Bootloader (Recommended)**
 
     At Clover Bootloader Screen,  
     Press F4 to extract. In some case will be Fn+F4. (There will be no feedback)  
     > ACPI file will be save to **`EFI/CLOVER/ACPI/Orign`** folder. 
 
- - **[AIDA64 Engineer] (#aida64) (Exteact In Windows)**
+ - #### **[AIDA64 Engineer] (#aida64) (Exteact In Windows)**
 
     1. Download [AIDA64].
     2. Use ACPI TOOL
