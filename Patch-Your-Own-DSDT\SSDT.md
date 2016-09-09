@@ -32,7 +32,8 @@
     ```
 
  2. **Disassemble with refs.txt**  
-    1. Move all Named **`DSDT.*`** **`SSDT*.*`** files to a folder, Change it's name into **`DSDT.aml`**  **`SSDT*.aml`**. 
+    1. Move all Named **`DSDT.*`** **`SSDT*.*`** files to a folder,  
+        Change it's name into **`DSDT.aml`**  **`SSDT*.aml`**. 
     2. Copy
         ```
         External(MDBG, MethodObj, 1)
