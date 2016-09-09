@@ -11,7 +11,7 @@
     - [Extract]
     - [Disassemble]
     - [Patch]
-  - [Create CPU Speedstep SSDT]
+  - [CPU Speedstep SSDT]
  - Tools
   - [CPUSpeedstepDumper]
   - [iMessageDebug]
