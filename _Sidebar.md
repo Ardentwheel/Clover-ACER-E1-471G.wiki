@@ -18,7 +18,7 @@
 
 
 
-[Upgrade UEFI BIOS]: <https://github.com/matthew728960/Clover-ACER-E1-471G/edit/master/Tools/BIOS/README.md>
+[Upgrade UEFI BIOS]: <https://github.com/matthew728960/Clover-ACER-E1-471G/blob/master/Tools/BIOS/README.md>
 [osx]: <http://www.tonymacx86.com/threads/unibeast-install-os-x-el-capitan-on-any-supported-intel-based-pc.172672/>
 [Win]: <https://github.com/matthew728960/Clover-ACER-E1-471G/wiki/Create-OS-X-Installer-On-Windows>
 [AR9462/AR5B22]: <https://github.com/matthew728960/Clover-ACER-E1-471G/tree/master/Tools/AR5B22>
