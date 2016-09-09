@@ -4,13 +4,13 @@
 >        - [Clover Bootloader] (#clover-bootloader-recommended) (Recommended)
 >        - [AIDA64] (#aida64-engineer-exteact-in-windows)
 >  - [Disassemble] (#disassemble)
->        1. [Install Iasl] (#iasl)
->        2. [Disassemble with refs.txt] (#disassemble_with_refs)
+>        1. [Install Iasl] (#install-iasl-in-terminal)
+>        2. [Disassemble with refs.txt] (#disassemble-with-refs.txt)
 >  - [Patch] (#patch)
->        1. [Download MaciASL] (#maciasl)
->        2. [Use Comment patch] (#comment)
->        3. [Add Sources] (#sources)
->        4. [Patch You Own Need] (#own_need)
+>        1. [Download MaciASL] (#download-maciasl)
+>        2. [Add Sources] (#add-sources)
+>        3. [Use Comment Patch] (#use-comment-patch)
+>        4. [Patch You Own Need] (#patch-you-own-need)
 
 # [Extract] (#extract)
  - #### **Clover Bootloader (Recommended)**
@@ -19,7 +19,7 @@
     Press F4 to extract. In some case will be Fn+F4. (There will be no feedback)  
     > ACPI file will be save to **`EFI/CLOVER/ACPI/Orign`** folder. 
 
- - #### **[AIDA64 Engineer] (#aida64) (Exteact In Windows)**
+ - #### **AIDA64 Engineer (Exteact In Windows)**
 
     1. Download [AIDA64].
     2. Use ACPI TOOL
@@ -29,7 +29,7 @@
 
 # [Disassemble] (#disassemble)
 
- 1. **Install Iasl In Terminal**
+ 1. #### **Install Iasl In Terminal**
     ```
     cd ~/Downloads
     curl -# -L -o iasl.zip https://bitbucket.org/RehabMan/acpica/downloads/iasl.zip
@@ -38,7 +38,7 @@
     iasl -v
     ```
 
- 2. **Disassemble with refs.txt**  
+ 2. #### **Disassemble with refs.txt**  
     1. Move all Named **`DSDT.*`** **`SSDT*.*`** files to a folder,  
         Change it's name into **`DSDT.aml`**  **`SSDT*.aml`**. 
     2. Copy
@@ -54,7 +54,7 @@
         External(_GPE.VHOV, MethodObj, 3)
         ```
 
-    3. **In Terminal**  
+    3. #### **In Terminal**  
        ```
        cd "The folder you using"
        pbpaste>refs.txt
@@ -63,13 +63,14 @@
        cp *.dsl ~/desktop/Disassembled/
        ```
 
-    4. Disassembled DSDT/SSDT In Desktop  
+    4. #### **Disassembled DSDT/SSDT In Desktop**  
         You will find all *.dsl in desktop's Disassembled folder prepare to patch. 
 <br />
 
 # [Patch] (#patch)
- 1. **Download [MaciASL]**
- 2. **Add Sources**
+ 1. #### **Download [MaciASL]**
+
+ 2. #### **Add Sources**
 
     | Name | URL |
     |:----:|:---:|
@@ -86,7 +87,7 @@
     | PJALM Intel 9 | http://pjalm.com/repos/intel9 |
     | PJALM Gigabyte | http://pjalm.com/repos/gigabyte |
 
- 3. **Use Comment patch**
+ 3. #### **Use Comment patch**
     > **Warning:**  
     >   Not all patch need to used, Choose only what you need!  
     >   [Using_Patch_List] - Current used patch of this project.  
@@ -103,7 +104,7 @@
     - Add IMEI (do not use if your DSDT or SSDTs already have IMEI/HECI/MEI device)
     - Backlight
 
- 4. Patch You Own Need
+ 4. #### Patch You Own Need
 
 [AIDA64]: <https://www.aida64.com/downloads>
 [MaciASL]: <https://bitbucket.org/RehabMan/os-x-maciasl-patchmatic/downloads>
