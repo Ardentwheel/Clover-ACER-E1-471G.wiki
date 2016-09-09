@@ -4,13 +4,13 @@
 >        - [Clover Bootloader] (#clover) (Recommended)
 >        - [AIDA64] (#aida64)
 >  - [Disassemble] (#disassemble)
->        1. Install Iasl
->        2. Disassemble with refs.txt
+>        1. [Install Iasl] (#iasl)
+>        2. [Disassemble with refs.txt] (#disassemble_with_refs)
 >  - [Patch] (#patch)
->        1. Download MaciASL
->        2. Use Comment patch
->        3. Use Comment patch
->        4. Patch You Own Need
+>        1. [Download MaciASL] (#maciasl)
+>        2. [Use Comment patch] (#comment)
+>        3. [Add Sources] (#sources)
+>        4. [Patch You Own Need] (#own_need)
 
 # [Extract] (#extract)
  - **[Clover Bootloader] (#clover) (Recommended)**
