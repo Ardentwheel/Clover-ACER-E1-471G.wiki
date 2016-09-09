@@ -54,7 +54,7 @@
         External(_GPE.VHOV, MethodObj, 3)
         ```
 
-    3. #### **In Terminal**  
+    3. **In Terminal**  
        ```
        cd "The folder you using"
        pbpaste>refs.txt
