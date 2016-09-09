@@ -1,10 +1,16 @@
 
 > ### **Contents**
->  1. [Extract] (#extract)
->   - [Clover Bootloader] (#clover) (Recommended)
->   - [AIDA64] (#aida64)
->  2. [Disassemble] (#disassemble)
->  3. [Patch] (#patch)
+>  - [Extract] (#extract)
+>        - [Clover Bootloader] (#clover) (Recommended)
+>        - [AIDA64] (#aida64)
+>  - [Disassemble] (#disassemble)
+>        1. Install Iasl
+>        2. Disassemble with refs.txt
+>  - [Patch] (#patch)
+>        1. Download MaciASL
+>        2. Use Comment patch
+>        3. Use Comment patch
+>        4. Patch You Own Need
 
 # [Extract] (#extract)
  - **[Clover Bootloader] (#clover) (Recommended)**
@@ -19,6 +25,7 @@
     2. Use ACPI TOOL
         ![] (http://i.imgur.com/B8zYLPK.jpg)  
         ![] (http://i.imgur.com/VmSWcCE.jpg)  
+<br />
 
 # [Disassemble] (#disassemble)
 
@@ -52,7 +59,13 @@
        cd "The folder you using"
        pbpaste>refs.txt
        iasl -da -dl -fe refs.txt *.aml
+       mkdir ~/desktop/Disassembled
+       cp *.dsl ~/desktop/Disassembled/
        ```
+
+    4. Disassembled DSDT/SSDT In Desktop  
+        You will find all *.dsl in desktop's Disassembled folder prepare to patch. 
+<br />
 
 # [Patch] (#patch)
  1. **Download [MaciASL]**
@@ -90,7 +103,7 @@
     - Add IMEI (do not use if your DSDT or SSDTs already have IMEI/HECI/MEI device)
     - Backlight
 
-
+ 4. Patch You Own Need
 
 [AIDA64]: <https://www.aida64.com/downloads>
 [MaciASL]: <https://bitbucket.org/RehabMan/os-x-maciasl-patchmatic/downloads>
