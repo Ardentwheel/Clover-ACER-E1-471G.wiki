@@ -24,7 +24,7 @@
 [AR9462/AR5B22]: <https://github.com/matthew728960/Clover-ACER-E1-471G/tree/master/Tools/AR5B22>
 [Patch Your Own DSDT\SSDT]: <https://github.com/matthew728960/Clover-ACER-E1-471G/wiki/Patch-Your-Own-DSDT%5CSSDT>
 [Extract]: <https://github.com/matthew728960/Clover-ACER-E1-471G/wiki/Patch-Your-Own-DSDT%5CSSDT#extract>[Disassemble]: <https://github.com/matthew728960/Clover-ACER-E1-471G/wiki/Patch-Your-Own-DSDT%5CSSDT#disassemble>
-[Patch]: <https://github.com/matthew728960/Clover-ACER-E1-471G/wiki/Patch-Your-Own-DSDT%5CSSDT#patch
+[Patch]: <https://github.com/matthew728960/Clover-ACER-E1-471G/wiki/Patch-Your-Own-DSDT%5CSSDT#patch>
 [Create CPU Speedstep SSDT]: <https://github.com/matthew728960/Clover-ACER-E1-471G/wiki/>
 [CPUSpeedstepDumper]: <https://github.com/matthew728960/Clover-ACER-E1-471G/tree/master/Tools/CPUSpeedstepDump>
 [iMessageDebug]: <https://github.com/matthew728960/Clover-ACER-E1-471G/tree/master/Tools/iMessageDebug>
