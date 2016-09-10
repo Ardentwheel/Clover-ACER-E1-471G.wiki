@@ -52,6 +52,7 @@
         External(_SB.PCI0.SAT0.SDSM, MethodObj, 4)
         External(_SB.PCI0.SAT1.SDSM, MethodObj, 4)
         External(_GPE.VHOV, MethodObj, 3)
+        External (_SB_.PCI0.PEG0.PEGP._OFF, MethodObj, 1) //Disable Nvidia, copy only you need.
         ```
 
     3. **In Terminal**  
