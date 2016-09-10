@@ -75,7 +75,7 @@
     | Name | URL |
     |:----:|:---:|
     | Laptop-DSDT-Patch | http://raw.github.com/RehabMan/Laptop-DSDT-Patch/master |
-    | OS-X-ACPI-Debug | http://raw.github.com/RehabMan/OS-X-ACPI-Debug/master |
+    | [OS-X-ACPI-Debug] | http://raw.github.com/RehabMan/OS-X-ACPI-Debug/master |
     | Audio_ALCInjection | https://raw.github.com/toleda/audio_ALCInjection/master |
     | Audio_hdmi_hd4000 | https://raw.github.com/toleda/audio_hdmi_hd4000/master |
     | Yuki-Judai | http://raw.github.com/Yuki-Judai/dxxs-DSDT-Patch/master |
@@ -109,3 +109,4 @@
 [AIDA64]: <https://www.aida64.com/downloads>
 [MaciASL]: <https://bitbucket.org/RehabMan/os-x-maciasl-patchmatic/downloads>
 [Using_Patch_List]: <https://github.com/matthew728960/Clover-ACER-E1-471G/tree/master/Tools/DSDT-Patch/Using_Patch_List.md>
+[OS-X-ACPI-Debug]: <https://github.com/RehabMan/OS-X-ACPI-Debug/>
