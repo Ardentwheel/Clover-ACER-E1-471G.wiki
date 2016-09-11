@@ -12,6 +12,7 @@
     - [Disassemble]
     - [Patch]
   - [CPU Speedstep SSDT]
+  - [Speedup Reatarting OS X]
  - Tools
   - [CPUSpeedstepDumper]
   - [iMessageDebug]
@@ -26,6 +27,8 @@
 [Extract]: <https://github.com/matthew728960/Clover-ACER-E1-471G/wiki/Patch-DSDT%5CSSDT#extract>
 [Disassemble]: <https://github.com/matthew728960/Clover-ACER-E1-471G/wiki/Patch-DSDT%5CSSDT#disassemble>
 [Patch]: <https://github.com/matthew728960/Clover-ACER-E1-471G/wiki/Patch-DSDT%5CSSDT#patch>
-[CPU Speedstep SSDT]: <https://github.com/matthew728960/Clover-ACER-E1-471G/wiki/>
+[CPU Speedstep SSDT]: <https://github.com/matthew728960/Clover-ACER-E1-471G/wiki/CPU-Speedstep-SSDT>
+[Speedup Reatarting OS X]: <https://github.com/matthew728960/Clover-ACER-E1-471G/wiki/Speedup-Reatarting-OS-X>
 [CPUSpeedstepDumper]: <https://github.com/matthew728960/Clover-ACER-E1-471G/tree/master/Tools/CPUSpeedstepDump>
 [iMessageDebug]: <https://github.com/matthew728960/Clover-ACER-E1-471G/tree/master/Tools/iMessageDebug>
+

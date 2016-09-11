@@ -23,8 +23,8 @@
 
     1. Download [AIDA64].
     2. Use ACPI TOOL
-        ![] (http://i.imgur.com/B8zYLPK.jpg)  
-        ![] (http://i.imgur.com/VmSWcCE.jpg)  
+        ![] [dida64image0]  
+        ![] [dida64image1]   
 <br />
 
 # [Disassemble] (#disassemble)
@@ -108,6 +108,9 @@
  4. #### Patch You Own Need
 
 [AIDA64]: <https://www.aida64.com/downloads>
+[dida64image0]: <https://github.com/matthew728960/Clover-ACER-E1-471G/wiki/image/Patch-DSDT/Patch-DSDT-0.jpeg>
+[dida64image1]: <https://github.com/matthew728960/Clover-ACER-E1-471G/wiki/image/Patch-DSDT/Patch-DSDT-1.jpeg>
 [MaciASL]: <https://bitbucket.org/RehabMan/os-x-maciasl-patchmatic/downloads>
 [Using_Patch_List]: <https://github.com/matthew728960/Clover-ACER-E1-471G/tree/master/Tools/DSDT-Patch/Using_Patch_List.md>
 [OS-X-ACPI-Debug]: <https://github.com/RehabMan/OS-X-ACPI-Debug/>
+
