@@ -29,7 +29,7 @@
 
     If you were using Clover Configurator, It look like this:
 
-    ![] (default_ssdt)
+    ![] [default_ssdt]
 
    - Restart System
 
