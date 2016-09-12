@@ -2,7 +2,11 @@
 > - Clover EFI Bootloader
 > - [DarwinDumper]
 
-    This Page only apply to Clover Bootloader, Cause I only tested on Clover Bootloader.
+
+    This Page only apply to Clover Bootloader,  
+        Cause I only tested it on Clover Bootloader.
+
+<br />
 
 1. Run DarwinDumper  
     ![][darwindumperimage]
