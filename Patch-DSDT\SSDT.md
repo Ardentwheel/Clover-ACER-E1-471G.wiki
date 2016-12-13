@@ -5,7 +5,7 @@
 >        - [AIDA64] (#aida64-engineer-exteact-in-windows)
 >  - [Disassemble] (#disassemble)
 >        1. [Install Iasl] (#install-iasl-in-terminal)
->        2. [Disassemble with refs.txt] (#disassemble-with-refs.txt)
+>        2. [Disassemble with refs.txt] (#disassemble-with-refstxt)
 >  - [Patch] (#patch)
 >        1. [Download MaciASL] (#download-maciasl)
 >        2. [Add Sources] (#add-sources)
