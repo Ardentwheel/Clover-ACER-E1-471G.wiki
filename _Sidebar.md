@@ -21,7 +21,8 @@
 [Installation Guide]: <https://github.com/matthew728960/Clover-ACER-E1-471G/wiki>
 [Upgrade UEFI BIOS]: <https://github.com/matthew728960/Clover-ACER-E1-471G/blob/master/Tools/BIOS/README.md>
 [OS X]: <http://www.tonymacx86.com/threads/unibeast-install-os-x-el-capitan-on-any-supported-intel-based-pc.172672/>
-[Windows]: <https://github.com/matthew728960/Clover-ACER-E1-471G/wiki/Create-OS-X-Installer-On-Windows>
+[Windows]: <http://bbs.feng.com/read-htm-tid-10997504.html>
+[Windows2]: <https://github.com/matthew728960/Clover-ACER-E1-471G/wiki/Create-OS-X-Installer-On-Windows>
 [AR9462/AR5B22]: <https://github.com/matthew728960/Clover-ACER-E1-471G/tree/master/Tools/AR5B22>
 [Patch DSDT\SSDT]: <https://github.com/matthew728960/Clover-ACER-E1-471G/wiki/Patch-DSDT%5CSSDT>
 [Extract]: <https://github.com/matthew728960/Clover-ACER-E1-471G/wiki/Patch-DSDT%5CSSDT#extract>
